@@ -1,0 +1,65 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 30,
+
+  "modules-left": ["hyprland/workspaces", "tray"],
+  "modules-center": ["clock"],
+  "modules-right": [
+    "custom/cpu_temp",
+    "custom/gpu_temp",
+    "memory",
+    "battery",
+    "network",
+    "pulseaudio"
+  ],
+
+  "clock": {
+    "format": "{:%H:%M}",
+    "tooltip": true,
+    "tooltip-format": "{:%A, %d %B %Y}"
+  },
+
+  "memory": {
+    "format": " {used:0.1f}G ",
+    "tooltip": false
+  },
+
+  "custom/cpu_temp": {
+    "exec": "sensors | grep 'Core 0' | awk '{print $3}' | tr -d '+°C'",
+    "interval": 5,
+    "format": " {}°C",
+    "tooltip": false
+  },
+
+  "custom/gpu_temp": {
+    "exec": "nvidia-smi --query-gpu=temperature.gpu --format=csv,noheader,nounits",
+    "interval": 5,
+    "format": " {}.0°C",
+    "tooltip": false
+  },
+
+  "battery": {
+    "format": "{icon} {capacity}% ",
+    "format-icons": [" ", " ", " ", " ", " "],
+    "format-charging": " {icon} {capacity}%",
+    "format-full": " {capacity}%",
+    "tooltip": false
+  },
+
+  "network": {
+    "format-wifi": "  {essid} ",
+    "format-ethernet": " {ipaddr} ",
+    "format-disconnected": " ",
+    "tooltip": false
+  },
+
+  "pulseaudio": {
+    "format": "{icon} {volume}% ",
+    "format-muted": "  muted ",
+    "format-icons": {
+      "default": [" ", " ", " "]
+    },
+    "tooltip": false
+  }
+}
