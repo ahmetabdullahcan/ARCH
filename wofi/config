@@ -1,6 +1,7 @@
 [wofi]
 show-icons=true
 show-descriptions=false
+case-sensitive=false
 
 font=JetBrains Mono 12
 

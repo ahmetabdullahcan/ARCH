@@ -8,7 +8,8 @@ chosen=$(printf "Shutdown\nReboot\nLogout\nLock" | wofi \
     --height 200 \
     --prompt "" \
     --hide-scroll \
-    --no-actions)
+    --no-actions\
+    --no-history )
 
 case $chosen in
   Shutdown)
