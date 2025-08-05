@@ -8,6 +8,14 @@
   color: white;
 }
 
+tooltip {
+  background-color: rgba(10, 20, 40, 0.9); /* koyu mavi-siyah */
+  color: white;
+  border: 2px solid rgba(51, 204, 255, 0.93); /* biraz daha açık koyu mavi ton */
+  padding: 6px;
+  border-radius: 12px;
+}
+
 window#waybar {
   background-color: transparent;
 }
@@ -23,32 +31,17 @@ window#waybar {
 #tray,
 #custom-kernel,
 #custom-net_speed {
+  margin-top: 3px;
   padding: 6px;
-  background-color: rgba(10, 20, 40, 0.8); /* koyu mavi-siyah */
-  border: 2px solid rgb(53, 80, 133);  /* biraz daha açık koyu mavi ton */
-}
-
-
+  background-color: rgba(10, 20, 40, 1); /* koyu mavi-siyah */
+  border: 2px solid rgba(51, 204, 255, 0.93);  /* biraz daha açık koyu mavi ton */
+}  
 
 #workspaces button {
-  background-color: rgba(10, 20, 40, 0.8); /* diğer componentlerle aynı */
-  border: 2px solid rgb(99, 134, 204);     /* diğer componentlerle aynı */
-  padding: 6px;                            /* aynı padding */
-  margin: 0 4px;                           /* aynı margin */
-  border-radius: 24px;                      /* aynı border-radius */
-  color: white;
-  min-height: 0;
-  min-width: 0;
-  font-size: 11px;
-  font-family: 'JetBrainsMono Nerd Font', monospace;
-  transition: all 0.2s ease;
-}
-
-#workspaces button.active {
-  background-color: rgba(11, 32, 75, 0.8); /* aktif için hafif koyu ton */
+  background-color: rgba(11, 32, 75, 0.9); /* aktif için hafif koyu ton */
   border: 2px solid rgb(75, 114, 192);     /* aktif için daha koyu sınır */
   padding: 6px;
-  margin: 0 4px;
+  margin-top: 3px;
   border-radius: 24px;
   color: white;
   min-height: 0;
@@ -57,4 +50,19 @@ window#waybar {
   font-family: 'JetBrainsMono Nerd Font', monospace;
   transition: all 0.2s ease;
 }
+
+
+#workspaces button.active {
+  background-color: rgba(10, 20, 40, 1); /* diğer componentlerle aynı */
+  border: 2px solid rgba(51, 204, 255, 0.93);     /* diğer componentlerle aynı */
+  padding: 6px;                            /* aynı padding */
+  margin-top: 3px;
+  border-radius: 24px;                      /* aynı border-radius */
+  color: white;
+  min-height: 0;
+  min-width: 0;
+  font-size: 11px;
+  font-family: 'JetBrainsMono Nerd Font', monospace;
+  transition: all 0.2s ease;
+}  
 

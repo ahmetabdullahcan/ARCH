@@ -15,6 +15,11 @@
     "battery"
   ],
 
+  "hyprland/workspaces": {
+    "tooltip": true,
+    "tooltip-format": "Workspace: {name}"
+  },
+
   "custom/kernel": {
   "exec": "uname -r",
   "format": "  {} ",
@@ -31,7 +36,7 @@
   "memory": {
     "format": "  {used:0.1f}G ",
     "tooltip": true,
-    "tooltip-format": "{used:0.1f}G used / {total:0.1f}G total",
+    "tooltip-format": "{used:0.1f}G/{total:0.1f}G",
     "interval": 3
   },
 
@@ -57,7 +62,7 @@
     "format-charging": "  {icon} {capacity}% ",
     "format-full": "  {capacity}% ",
     "tooltip": true,
-    "formta-tooltip": "{remaining} remaining"
+    "format-tooltip": "{remaining} remaining"
   },
 
   "network": {
@@ -65,19 +70,19 @@
     "format-ethernet": "  {ipaddr} ",
     "format-disconnected": " ",
     "tooltip": false,
-    "on-click": "kitty -e nmtui"
+    "on-click": "kitty -e iwctl"
   },
 
   "custom/net_speed": {
     "exec": "bash -c 'IFACE=$(ip route get 1.1.1.1 2>/dev/null | grep -oP \"dev \\\\K\\\\w+\"); [ -z \"$IFACE\" ] && echo \"No net\" && exit; RX1=$(cat /sys/class/net/$IFACE/statistics/rx_bytes); TX1=$(cat /sys/class/net/$IFACE/statistics/tx_bytes); sleep 1; RX2=$(cat /sys/class/net/$IFACE/statistics/rx_bytes); TX2=$(cat /sys/class/net/$IFACE/statistics/tx_bytes); awk \"BEGIN{printf \\\"%.2f MB/s↓ %.2f MB/s↑\\n\\\", ($RX2-$RX1)/1024/1024, ($TX2-$TX1)/1024/1024}\" RX1=$RX1 RX2=$RX2 TX1=$TX1 TX2=$TX2'",
-    "interval": 1,
+    "interval": 1,  
     "tooltip": false,
     "format": "{}"
   },
 
   "pulseaudio": {
     "format": "{icon} {volume}% ",
-    "format-muted": "  muted ",
+    "format-muted": "  Muted ",
     "format-icons": {
       "default": [" ", "  ", "  "]
     },
