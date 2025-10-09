@@ -1,0 +1,106 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "type": "small",
+        "padding": {
+            "top": 3,
+            "left": 2
+        }
+    },
+    "modules": [
+        {
+            "type": "os",
+            "key": "󰌽 OS",
+            "keyColor": "#f4b860"
+        },
+        "break",
+        {
+            "type": "host",
+            "key": "󰌢 Host",
+            "keyColor": "#e0b050"
+        },
+        "break",
+        {
+            "type": "kernel",
+            "key": "󰌽 Kernel",
+            "keyColor": "#cba876"
+        },
+        "break",
+        {
+            "type": "uptime",
+            "key": "󰔠 Uptime",
+            "keyColor": "#bfa27a"
+        },
+        "break",
+        {
+            "type": "packages",
+            "key": "󰏖 Packages",
+            "keyColor": "#e6c89c"
+        },
+        "break",
+        {
+            "type": "shell",
+            "key": "󰆍 Shell",
+            "keyColor": "#b19a87"
+        },
+        "break",
+        {
+            "type": "display",
+            "key": "󰍹 Display",
+            "keyColor": "#9a8b77"
+        },
+        "break",
+        {
+            "type": "wm",
+            "key": "󰖲 WM",
+            "keyColor": "#b89db0"
+        },
+        "break",
+        {
+            "type": "theme",
+            "key": "󰏘 Theme",
+            "keyColor": "#cba876"
+        },
+        "break",
+        {
+            "type": "terminal",
+            "key": "󰆍 Terminal",
+            "keyColor": "#e6c89c"
+        },
+        "break",
+        {
+            "type": "cpu",
+            "key": "󰻠 CPU",
+            "keyColor": "#e07a3f"
+        },
+        "break",
+        {
+            "type": "gpu",
+            "key": "󰍛 GPU",
+            "keyColor": "#f4b860"
+        },
+        "break",
+        {
+            "type": "memory",
+            "key": "󰘚 Memory",
+            "keyColor": "#b45a30"
+        },
+        "break",
+        {
+            "type": "disk",
+            "key": "󰋊 Disk",
+            "keyColor": "#9b845e"
+        },
+        "break",
+        {
+            "type": "battery",
+            "key": "󰁹 Battery",
+            "keyColor": "#bfa27a"
+        },
+        "break",
+        {
+            "type": "colors",
+            "paddingLeft": 7
+        }
+    ]
+}

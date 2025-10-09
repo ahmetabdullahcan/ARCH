@@ -9,7 +9,6 @@
     "custom/cpu_temp",
     "custom/gpu_temp",
     "memory",
-    "network",
     "custom/net_speed",
     "pulseaudio",
     "battery"
@@ -65,19 +64,12 @@
     "format-tooltip": "{remaining} remaining"
   },
 
-  "network": {
-    "format-wifi": "   {essid} ",
-    "format-ethernet": "  {ipaddr} ",
-    "format-disconnected": " ",
-    "tooltip": false,
-    "on-click": "kitty -e iwctl"
-  },
-
   "custom/net_speed": {
     "exec": "bash -c 'IFACE=$(ip route get 1.1.1.1 2>/dev/null | grep -oP \"dev \\\\K\\\\w+\"); [ -z \"$IFACE\" ] && echo \"No net\" && exit; RX1=$(cat /sys/class/net/$IFACE/statistics/rx_bytes); TX1=$(cat /sys/class/net/$IFACE/statistics/tx_bytes); sleep 1; RX2=$(cat /sys/class/net/$IFACE/statistics/rx_bytes); TX2=$(cat /sys/class/net/$IFACE/statistics/tx_bytes); awk \"BEGIN{printf \\\"%.2f MB/s↓ %.2f MB/s↑\\n\\\", ($RX2-$RX1)/1024/1024, ($TX2-$TX1)/1024/1024}\" RX1=$RX1 RX2=$RX2 TX1=$TX1 TX2=$TX2'",
     "interval": 1,  
     "tooltip": false,
-    "format": "{}"
+    "format": " {} ",
+    "on-click": "kitty -e iwctl"
   },
 
   "pulseaudio": {
