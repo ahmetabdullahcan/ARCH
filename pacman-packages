@@ -9,3 +9,7 @@ sudo pacman -S hyprlock hyprpaper fastfetch btop
 #QT56
 
 sudo pacman -S qt5ct qt6ct
+
+#UTILS
+
+sudo pacman -S brightnessctl blueman
