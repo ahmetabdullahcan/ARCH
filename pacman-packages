@@ -4,7 +4,7 @@ sudo pacman -S mesa lib32-mesa vulkan-intel lib32-vulkan-intel intel-media-drive
 
 #HYPRLAND needs
 
-sudo pacman -S hyprlock hyprpaper fastfetch btop
+sudo pacman -S hyprlock hyprpaper fastfetch btop waybar
 
 #QT56
 
