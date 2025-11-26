@@ -1,24 +1,28 @@
 * {
   border: none;
-  border-radius: 24px;
+  border-radius: 10px;
   font-family: 'JetBrainsMono Nerd Font', monospace;
-  font-size: 11px;
+  font-size: 10px;
   font-weight: bold;
-  padding: 0px 0px;
-  margin: 0 4px;
-  color: white;
+  padding: 0;
+  margin: 0 3px;
+  color: #f5e8d0;
 }
 
 tooltip {
-  background-color: rgba(50, 30, 10, 0.9); /* koyu kahverengi */
-  color: white;
-  border: 3px solid rgba(210, 180, 140, 0.93); /* açık kahverengi/sandy ton */
-  padding: 6px;
-  border-radius: 12px;
+  background-color: rgba(20, 10, 5, 0.92);
+  color: #ffb37a;
+  border: 1px solid rgba(255, 100, 50, 0.6);
+  padding: 4px 6px;
+  border-radius: 6px;
 }
 
 window#waybar {
-  background-color: transparent;
+  background: rgba(10, 8, 8, 0.55);
+  border: 1px solid rgba(255, 100, 50, 0.25);
+  border-radius: 10px;
+  box-shadow: 0 0 6px rgba(255, 90, 40, 0.25);
+  padding: 2px 4px;
 }
 
 #clock,
@@ -32,37 +36,43 @@ window#waybar {
 #tray,
 #custom-kernel,
 #custom-net_speed {
-  margin-top: 3px;
-  padding: 6px;
-  background-color: rgba(50, 30, 10, 1); /* koyu kahverengi */
-  border: 3px solid rgba(210, 180, 140, 0.93);  /* açık kahverengi sınır */
-}  
-
-#workspaces button {
-  background-color: rgba(50, 30, 10, 1); /* diğer componentlerle aynı koyu kahverengi */
-  border: 3px solid rgba(210, 180, 140, 0.93); /* diğer componentlerle aynı açık kahverengi */
-  padding: 6px;
-  margin-top: 3px;
-  border-radius: 24px;
-  color: white;
-  min-height: 0;
-  min-width: 0;
-  font-size: 11px;
-  font-family: 'JetBrainsMono Nerd Font', monospace;
-  transition: all 0.2s ease;
+  background: transparent;
+  padding: 2px 6px;
+  border-radius: 6px;
 }
 
-#workspaces button.active {
-  background-color: rgba(80, 50, 20, 0.9); /* aktif için hafif açık kahverengi */
-  border: 3px solid rgb(160, 120, 60);     /* aktif için daha koyu kahverengi sınır */
+/* ========== Workspaces ========== */
+#workspaces {
+  background: transparent;
+  padding: 0;
+  margin: 0;
+}
 
-  padding: 6px;
-  margin-top: 3px;
-  border-radius: 24px;
-  color: white;
-  min-height: 0;
-  min-width: 0;
-  font-size: 11px;
-  font-family: 'JetBrainsMono Nerd Font', monospace;
-  transition: all 0.2s ease;
+#workspaces button {
+  background: transparent;
+  border: none;
+  padding: 2px 8px;
+  margin: 0;
+  border-radius: 6px;
+  color: #f5e8d0;
+  transition: background 0.2s ease;
+}
+
+/* Aktif workspace: sadece arka plan değişiyor */
+#workspaces button.active {
+  background: rgba(255, 100, 50, 0.3);
+  color: #ffffff;
+}
+
+#workspaces button:hover {
+  background: rgba(255, 100, 50, 0.15);
+}
+
+#clock,
+#pulseaudio,
+#battery,
+#network,
+#custom-cpu_temp,
+#custom-gpu_temp {
+  text-shadow: 0 0 3px rgba(255, 90, 40, 0.5);
 }
