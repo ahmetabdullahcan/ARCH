@@ -1,0 +1,56 @@
+# Genel ayarlar
+daemonize
+show-failed-attempts
+ignore-empty-password
+
+# Arka plan
+color=1e1e2e
+
+# İndikatör (kilit simgesi)
+indicator
+indicator-radius=120
+indicator-thickness=10
+
+# Ring (dış halka)
+ring-color=2a2a37
+ring-ver-color=b084cc
+ring-wrong-color=f38ba8
+ring-clear-color=f9e2af
+
+# İç daire
+inside-color=1e1e2e
+inside-ver-color=1e1e2e
+inside-wrong-color=1e1e2e
+inside-clear-color=1e1e2e
+
+# Çizgi (ayırıcı)
+line-color=00000000
+line-ver-color=00000000
+line-wrong-color=00000000
+line-clear-color=00000000
+
+# Separator (ring ile içi ayıran)
+separator-color=00000000
+
+# Text renkleri
+text-color=e6c89c
+text-ver-color=e6c89c
+text-wrong-color=e6c89c
+text-clear-color=e6c89c
+text-caps-lock-color=f9e2af
+
+# Key highlight
+key-hl-color=b084cc
+bs-hl-color=f38ba8
+
+# Caps lock uyarısı
+caps-lock-key-hl-color=f9e2af
+caps-lock-bs-hl-color=f38ba8
+
+# Font
+font=JetBrainsMono Nerd Font
+
+# Saat ve tarih (isteğe bağlı)
+clock
+datestr=%A, %d %B %Y
+timestr=%H:%M

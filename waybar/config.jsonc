@@ -72,7 +72,7 @@
     "interval": 1,  
     "tooltip": false,
     "format": " {} ",
-    "on-click": "kitty -e iwctl"
+    "on-click": "kitty -e nmtui"
   },
 
   "pulseaudio": {
