@@ -1,0 +1,54 @@
+# =========================
+# GLOBAL
+# =========================
+font=JetBrainsMono Nerd Font 10
+background-color=#0f172aee
+text-color=#f8fafc
+border-color=#b084cc
+border-size=2
+border-radius=12
+
+padding=12
+margin=10
+
+default-timeout=4000
+ignore-timeout=0
+
+layer=overlay
+anchor=top-right
+
+# =========================
+# GLASS EFFECT FEEL
+# =========================
+max-visible=5
+width=320
+height=120
+
+# =========================
+# PROGRESS BAR
+# =========================
+progress-color=#b084cc
+
+# =========================
+# GROUPING
+# =========================
+group-by=app-name
+
+# =========================
+# ICON
+# =========================
+icons=1
+max-icon-size=48
+
+# =========================
+# HOVER EFFECT
+# =========================
+[urgency=low]
+border-color=#64748b
+
+[urgency=normal]
+border-color=#b084cc
+
+[urgency=high]
+border-color=#f38ba8
+background-color=#1e293b

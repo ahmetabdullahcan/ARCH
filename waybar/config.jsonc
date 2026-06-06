@@ -1,0 +1,86 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 32,
+  "margin-left":4,
+  "margin-right":4,
+
+  "modules-left": ["custom/kernel","hyprland/workspaces", "tray"],
+  "modules-center": ["clock"],
+  "modules-right": [
+    "custom/cpu_temp",
+    "custom/gpu_temp",
+    "memory",
+    "custom/net_speed",
+    "pulseaudio",
+    "battery"
+  ],
+
+  "hyprland/workspaces": {
+      "tooltip": true,
+      "tooltip-format": "Workspace: {name}"
+    },
+
+  "custom/kernel": {
+  "exec": "uname -r",
+  "format": "  {} ",
+  "tooltip": true,
+  "tooltip-format": "Running on Linux kernel {}"
+  },
+
+  "clock": {
+    "format": " {:%H:%M} ",
+    "tooltip": true,
+    "tooltip-format": "{:%A, %d %B %Y}"
+  },
+
+  "memory": {
+    "format": "  {used:0.1f}G ",
+    "tooltip": true,
+    "tooltip-format": "{used:0.1f}G/{total:0.1f}G",
+    "interval": 3
+  },
+
+  "custom/cpu_temp": {
+    "exec": "sensors | grep 'Core 0' | awk '{print $3}' | tr -d '+°C'",
+    "interval": 5,
+    "format": "  {}°C ",
+    "tooltip": true,
+    "tooltip-format": "Intel Core I5-12500H"
+  },
+
+  "custom/gpu_temp": {
+    "exec": "nvidia-smi --query-gpu=temperature.gpu --format=csv,noheader,nounits",
+    "interval": 5,
+    "format": "  {}.0°C ",
+    "tooltip": true,
+    "tooltip-format": "NVIDIA GeForce RTX 3050 Ti"
+  },
+
+  "battery": {
+    "format": "{icon} {capacity}% ",
+    "format-icons": ["  ", "  ", "  ", "  ", "  "],
+    "format-charging": "  {icon} {capacity}% ",
+    "format-full": "  {capacity}% ",
+    "tooltip": true,
+    "format-tooltip": "{remaining} remaining"
+  },
+
+  "custom/net_speed": {
+    "exec": "bash -c 'IFACE=$(ip route get 1.1.1.1 2>/dev/null | grep -oP \"dev \\\\K\\\\w+\"); [ -z \"$IFACE\" ] && echo \"No net\" && exit; RX1=$(cat /sys/class/net/$IFACE/statistics/rx_bytes); TX1=$(cat /sys/class/net/$IFACE/statistics/tx_bytes); sleep 1; RX2=$(cat /sys/class/net/$IFACE/statistics/rx_bytes); TX2=$(cat /sys/class/net/$IFACE/statistics/tx_bytes); awk \"BEGIN{printf \\\"%.2f MB/s↓ %.2f MB/s↑\\n\\\", ($RX2-$RX1)/1024/1024, ($TX2-$TX1)/1024/1024}\" RX1=$RX1 RX2=$RX2 TX1=$TX1 TX2=$TX2'",
+    "interval": 1,  
+    "tooltip": false,
+    "format": " {} ",
+    "on-click": "kitty -e nmtui"
+  },
+
+  "pulseaudio": {
+    "format": "{icon} {volume}% ",
+    "format-muted": "  Muted ",
+    "format-icons": {
+      "default": [" ", "  ", "  "]
+    },
+    "tooltip": false,
+    "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle"
+  }
+}

@@ -1,0 +1,20 @@
+[wofi]
+mode=drun
+allow_images=true
+image_size=40
+term=kitty
+insensitive=true
+location=center
+no_actions=true
+case-sensitive=false
+allow-images=true
+
+font=JetBrainsMono Nerd Font 12
+
+prompt=Run:
+matching=substring
+scrollbar=true
+
+width=600
+height=400
+icon-size=24
