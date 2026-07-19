@@ -17,15 +17,16 @@
   ],
 
   "hyprland/workspaces": {
-      "tooltip": true,
-      "tooltip-format": "Workspace: {name}"
+    "tooltip": true,
+    "tooltip-format": "Workspace: {name}",
+    "on-click": "echo a"
     },
 
   "custom/kernel": {
-  "exec": "uname -r",
-  "format": "  {} ",
-  "tooltip": true,
-  "tooltip-format": "Running on Linux kernel {}"
+    "exec": "uname -r",
+    "format": "  {} ",
+    "tooltip": true,
+    "tooltip-format": "Running on Linux kernel {}"
   },
 
   "clock": {

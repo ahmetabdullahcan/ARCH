@@ -1,3 +1,4 @@
+
 * {
   border: none;
   font-family: 'JetBrainsMono Nerd Font', monospace;
@@ -18,7 +19,6 @@ tooltip {
   padding: 6px;
 }
 
-/* ───────────── TOP BAR ───────────── */
 window#waybar {
   background: transparent;
   border: none;
@@ -26,7 +26,6 @@ window#waybar {
 
   margin: 6px 10px 0 10px;
 }
-/* ───────────── MODULES ───────────── */
 #clock,
 #memory,
 #battery,
@@ -47,14 +46,12 @@ window#waybar {
   border: 1px solid rgba(176, 132, 204, 1.0);
 }
 
-/* glow sadece önemli modüller */
 #clock,
 #battery,
 #network {
   text-shadow: 0 0 6px rgba(176, 132, 204, 0.25);
 }
 
-/* ───────────── WORKSPACES ───────────── */
 #workspaces {
   background: rgba(42, 42, 55, 0.7);
 
