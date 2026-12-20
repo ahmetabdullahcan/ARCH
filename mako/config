@@ -2,14 +2,14 @@
 # GLOBAL
 # =========================
 font=JetBrainsMono Nerd Font 10
-background-color=#0f172aee
-text-color=#f8fafc
-border-color=#b084cc
+background-color=#172231f2
+text-color=#d7e2e3
+border-color=#86c8bb
 border-size=2
-border-radius=12
+border-radius=8
 
-padding=12
-margin=10
+padding=10
+margin=8
 
 default-timeout=4000
 ignore-timeout=0
@@ -27,7 +27,7 @@ height=120
 # =========================
 # PROGRESS BAR
 # =========================
-progress-color=#b084cc
+progress-color=#86c8bb
 
 # =========================
 # GROUPING
@@ -47,8 +47,8 @@ max-icon-size=48
 border-color=#64748b
 
 [urgency=normal]
-border-color=#b084cc
+border-color=#86c8bb
 
 [urgency=high]
-border-color=#f38ba8
-background-color=#1e293b
+border-color=#d98282
+background-color=#252b38

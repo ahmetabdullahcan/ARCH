@@ -1,7 +1,7 @@
 #!/bin/bash
 
 CHOICE=$(echo -e "⏻ Shutdown\n Reboot\n󰍃 Logout\n󰤄 Suspend" | wofi --dmenu \
---width 300 --height 210 \
+--width 300 --height 230 \
 --prompt "Power Menu")
 
 case "$CHOICE" in

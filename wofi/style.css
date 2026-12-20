@@ -1,40 +1,54 @@
 window {
-        background-color: rgba(30, 30, 46, 0.75);
-
-    border-radius: 12px;
+    background-color: rgba(23, 34, 49, 0.96);
+    border-radius: 8px;
     padding: 10px;
 
-    color: rgba(230, 200, 156, 1.0);
-
+    color: rgba(215, 226, 227, 1.0);
+    
     font-family: "JetBrainsMono Nerd Font", monospace;
     font-size: 15px;
 
-    border: 1px solid rgba(176, 132, 204, 0.25);
+    border: 1px solid rgba(134, 200, 187, 0.7);
+    box-shadow: 0 4px 18px rgba(5, 10, 15, 0.35);
 }
 
 #input {
-    background-color: rgba(42, 42, 55, 0.9);
-    color: rgba(230, 200, 156, 1.0);
+    background-color: rgba(17, 24, 39, 0.9);
+    color: rgba(215, 226, 227, 1.0);
 
     border-radius: 8px;
-    padding: 6px;
+    padding: 8px;
+    margin-bottom: 12px;
 
-    margin-bottom: 10px;
+    border: 1px solid rgba(134, 200, 187, 0.35);
+}
 
-    border: 1px solid rgba(176, 132, 204, 0.2);
+#input:focus {
+    border: 1px solid rgba(134, 200, 187, 0.8);
 }
 
 #entry {
-    padding: 6px;
-    margin: 2px;
+    padding: 8px;
+    margin: 3px 0;
     border-radius: 6px;
 
-    color: rgba(230, 200, 156, 0.85);
+    color: rgba(169, 184, 188, 0.8);
+    transition: background-color 0.16s ease, color 0.16s ease;
 }
 
 #entry:selected {
-    background-color: rgba(176, 132, 204, 0.18);
-    color: rgba(230, 200, 156, 1.0);
+    background-color: rgba(134, 200, 187, 0.18);
+    color: rgba(215, 226, 227, 1.0);
 
-    border-left: 2px solid rgba(176, 132, 204, 0.8);
+    border-left: 3px solid rgba(134, 200, 187, 1.0);
+    padding-left: 5px;
+}
+
+#entry:hover {
+    background-color: rgba(134, 200, 187, 0.1);
+    color: rgba(215, 226, 227, 1.0);
+}
+
+#scroll {
+    transition: all 0.2s ease;
 }
